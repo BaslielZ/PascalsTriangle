@@ -20,3 +20,8 @@ void setBackgroundColor(int c) {
 	printf("\x1b[%dm", c + 10);
 	fflush(stdout);
 }
+
+void resetColor(void) {
+	printf("\x1b[0m");
+	fflush(stdout);
+}

@@ -6,3 +6,4 @@ void setBackgroundColor(int c);
 void clearScreen(void);
 void gotoXY(int x, int y);
 void changeColor(int c);
+void resetColor(void);
